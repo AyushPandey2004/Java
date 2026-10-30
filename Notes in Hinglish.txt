@@ -1,0 +1,144 @@
+-> How to Download Java (JDK) on PC :-
+
+Step 1 : Apna web browser open karo.
+
+Step 2 : Search karo "Download JDK (Java Development Kit)".
+
+Step 3 : Official Oracle website open karo.
+
+Step 4 : Download JDK option par click karo.
+
+Step 5 : Apne PC ke liye compatible version select karo (Windows x64).
+
+Step 6 : Download button par click karo. Downloading start ho jayegi.
+
+
+-> How to Install Java (JDK) on PC :-
+
+Step 1 : File Explorer open karo.
+
+Step 2 : Downloads folder mein jao.
+
+Step  3: Download ki hui JDK installer file par double-click karo.
+
+Step 4 : Installation instructions ko follow karo aur default settings ke saath JDK install karo.
+
+Step 5 : Installation complete hone tak wait karo.
+
+
+-> How to Set Up JDK Path on PC :-
+
+Step 1 : File Explorer open karo.
+
+Step 2 : This PC mein jao.
+
+Step 3 : Program Files folder open karo.
+
+Step 4 : Java folder open karo.
+
+Step 5 : JDK folder open karo, phir Bin folder open karo aur uska complete path copy karo.
+
+Step 6 : Windows + S press karo ya Windows Search open karo. "Edit the system environment variables" search karo aur us par click karo.
+
+Step 7 : Environment Variables button par click karo.
+
+Step 8 : System Variables ke andar Path variable select karo aur Edit par click karo.
+
+Step 9 : New par click karo aur copied JDK Bin folder ka path paste karo.
+
+Step 10 : OK par click karke changes save karo.
+
+Step 11 : Environment Variables window ko close karne ke liye OK par click karo.
+
+Step 12 : System Properties window ko close karne ke liye bhi OK par click karo.
+
+Ab JDK Path successfully set up ho gaya hai.
+
+
+-> How to Install IDE (Integrated Development Environment) :-
+
+Step 1 : Microsoft Store ya official Visual Studio Code website open karo.
+
+Step 2 : Visual Studio Code (VS Code) search karo.
+
+Step 3 : Get ya Download button par click karo.
+
+Step 4 : VS Code ka download start ho jayega.
+
+
+-> How to Set Up IDE (VS Code) :-
+
+Step 1 : VS Code open karo.
+
+Step 2 : Left side mein Extensions option par click karo.
+
+Step 3 : Search karo "Java Extension Pack" aur "Code Runner". Dono extensions install karo.
+
+Note : Java Extension Pack Java development ke liye required extensions provide karta hai. Code Runner ko configure karna pad sakta hai.
+
+Step 4 : VS Code ke Settings mein jao.
+
+Step 5 : Search karo "Code Runner".
+
+Step 6 : "Run In Terminal" option ko tick karo.
+
+Ab VS Code Java programming ke liye ready hai.
+
+
+-> What is a Programming Language :-
+
+Programming language ek formal language hoti hai jiska use computer ko instructions dene ke liye kiya jata hai, taaki computer specific tasks perform kar sake.
+
+Iski help se programmers programs likhte hain jo computer ko different operations perform karne mein help karte hain.
+
+
+-> Introduction to Java :-
+
+1) Java ek high-level, object-oriented, platform-independent aur class-based programming language hai, jise James Gosling aur unki team ne 1991 mein Sun Microsystems mein develop kiya tha.
+
+2) Java officially 1995 mein release hua tha.
+
+3) Java ka original naam Oak tha, jo Oak tree se inspired tha. Lekin Oak naam pehle se ek doosri company ke paas registered trademark tha. Isliye developers ne 1995 mein iska naam change karke Java rakh diya. Java naam Java coffee se inspired tha, jo Indonesia ke Java island se associated hai.
+
+-> How Java Works :-
+
+1) Java ek compiled aur interpreted programming language hai. Iska source code pehle bytecode mein convert hota hai, jise JVM execution ke liye machine code mein convert karta hai.
+
+2) Source Code(.java) -> Byte Code(.class) -> Machine Code.
+
+-> Difference between Source Code, Bytecode and Machine Code :-
+
+1) Source Code(.java) : Source code woh code hota hai jo programmer kisi programming language mein likhta hai, jaise Java, C ya C++.
+
+		        ex : System.out.println("Hello World");
+
+2) Byte Code(.class) : Bytecode ek intermediate code hota hai, jo Java compiler source code ko compile karke generate karta hai. Isse JVM execute kar sakta hai.
+
+	               ex : getstatic
+		            ldc
+		            invokevirtual
+
+3) Machine Code : Machine code woh instructions hote hain jo processor (CPU) directly execute karta hai. Ye processor ke architecture ke according hote hain.
+
+		  ex : 10110000 01100001
+
+
+-> Components of Java :
+
+1) JVM :
+	1) JVM stands for Java Virtual Machine.
+	2) JVM Bytecode ko execute karta hai.
+
+2) JRE :
+	1) JRE stands for Java Runtime Environment.
+	2) JRE Java program run karne ke liye required environment provide karta hai.
+
+3) JDK : 
+	1) JDK stands for Java Development Kit.
+	2) JDK Java programs develop aur compile karne ke tools provide karta hai.
+
+4) JIT :
+	1) JIT stands for Java Just In Time.
+	2) JIT Bytecode ke frequently executed parts ko machine code mein compile karta hai, jisse execution fast hota hai.
+
+5) Diagram : JDK -> JRE -> JVM -> JIT.
