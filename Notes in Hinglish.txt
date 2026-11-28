@@ -142,3 +142,96 @@ Iski help se programmers programs likhte hain jo computer ko different operation
 	2) JIT Bytecode ke frequently executed parts ko machine code mein compile karta hai, jisse execution fast hota hai.
 
 5) Diagram : JDK -> JRE -> JVM -> JIT.
+
+-> Java Code Basics(hello.java) :
+
+1) import java.util.*; : Ye ek import statement hai jiska use doosre package ki classes ko apne Java program mein use karne ke liye kiya jata hai. Tum package ko ek folder ki tarah samajh sakte ho, jisme related classes aur interfaces grouped hote hain.
+
+2) public class hello{} :
+	i) public : Ek access modifier hai jo class ko doosri classes se accessible banata hai, access rules ke according.
+	ii) class : Java ka ek keyword hai jiska use class declare karne ke liye kiya jata hai.
+	iii) hello : Class ka naam hai aur iska naam file name ke same hona chahiye. ex -> hello.java
+	iv) {} : Class ke body ko define karta hai.
+
+3) public static void main(String args[]){} : Iska use class ke andar kiya jata hai.
+	i) public : JVM ko main method access karne ki permission deta hai.
+	ii) static : Method ko bina object create kiye call karne ki permission deta hai.
+	iii) void : Indicate karta hai ki method koi value return nahi karta hai.
+	iv) main : Method ka naam hai.
+	v) String : Java ki ek predefined class hai jo text represent karti hai.
+	vi) args[] : Ek array variable hai jisme command-line arguments store hote hain.
+	vii) {} : Main method ke body ko define karta hai.
+	Note : Java mein String args[] aur String[] args dono valid hain.
+
+4) System.out.println("Hello World"); -> Iska use main method ke andar output display karne ke liye kiya jata hai.
+	i) System : Java ki ek predefined class hai.
+	ii) out : System class ka ek static output stream hai.
+	iii) println() : Output print karta hai aur cursor ko next line par move kar deta hai.
+	iv) "Hello World" : Ek String hai jo screen par display hogi.
+	v) ; : Statement ko terminate karta hai.
+
+Note : 1) Methods ke liye camelCase naming convention use karte hain. ex : addTwoNumbers
+	   2) Classes ke liye PascalCase naming convention use karte hain. ex : AddTwoNumbers.
+
+
+-> Variable(variables.java) : Variable ek named memory location hota hai jiska use program mein data store karne ke liye kiya jata hai. Isme store ki hui value program execution ke dauran change ki ja sakti hai.
+	1) Syntax:
+		data_type variable_name = value;
+
+	2) Example:
+		int age = 20;
+
+	3) Here:
+		int data type hai.
+		age variable ka naam hai.
+		20 variable mein store ki hui value hai.
+
+	4) Important Rules for Naming Variables :
+		1. Variable names mein spaces nahi hone chahiye.
+		2. Variable names kisi digit se start nahi ho sakte.
+		3. Java keywords ko variable names ke roop mein use nahi kar sakte.
+		4. Variable names case-sensitive hote hain.
+		5. Variable names mein letters, digits, underscores aur dollar signs use kar sakte hain.
+		6. Meaningful variable names use karne ki recommendation di jati hai.
+
+	5) Types of Variable : 
+		1. Local Variable : Method, constructor ya block ke andar declare kiye gaye variable ko local variable kehte hain. Isko sirf uske declared scope ke andar hi access kiya ja sakta hai.
+		2. Instance Variable : Class ke andar lekin methods, constructors aur blocks ke bahar, bina static keyword ka use kiye declare kiye gaye variable ko instance variable kehte hain. Har object ko iski apni separate copy milti hai.
+		3. Static Variable : Class ke andar static keyword ka use karke declare kiye gaye variable ko static variable kehte hain. Ye class se belong karta hai aur us class ke sabhi objects ke beech shared hota hai.
+
+
+-> Datatypes(datatypes.java) : Data type define karta hai ki kisi variable mein kis type ka data store kiya jayega.
+	1) Syntax : data_type variable_name = value;
+	2) Example : int age = 20;
+	3) Types of Data Types :
+		1) Primitive Data Types : Primitive data types Java ke 8 built-in data types hote hain. Inka use simple values directly store karne ke liye kiya jata hai.
+
+			1. byte: Small integer values store karne ke liye use hota hai. Iski range -128 se 127 tak hoti hai.
+
+			2. short: byte se larger integer values store karne ke liye use hota hai. Iski range -32,768 se 32,767 tak hoti hai.
+
+			3. int: Whole numbers store karne ke liye use hota hai. Ye Java mein sabse commonly used integer data type hai.
+
+			4. long: Bahut large whole numbers store karne ke liye use hota hai. Value ke end mein L lagaya jata hai.
+
+			5. float: Decimal numbers store karne ke liye use hota hai. Value ke end mein f lagaya jata hai.
+
+			6. double: Decimal numbers store karne ke liye use hota hai. Ye float ke comparison mein zyada precision provide karta hai.
+
+			7. char: Single character store karne ke liye use hota hai. Character ko single quotes (' ') ke andar likha jata hai.
+
+			8. boolean: Sirf do possible values store kar sakta hai: true ya false.
+
+		2) Non-Primitive Data Types : Non-primitive data types ko reference data types bhi kaha jata hai. Inka use objects ko refer karne aur complex data represent karne ke liye kiya jata hai.
+
+			1. String: Characters ki sequence ya text store karne ke liye use hota hai. For example, "Hello World".
+
+			2. Array: Ek hi variable mein same data type ki multiple values store karne ke liye use hota hai.
+
+			3. Class: Ek blueprint ya template hoti hai jiska use objects create karne ke liye kiya jata hai. Ye objects ki properties aur behaviours define karti hai.
+
+			4. Object: Kisi class ka instance hota hai. Isme class ke through define kiya gaya data aur methods ho sakte hain.
+
+			5. Interface: Ek contract define karne ke liye use hota hai jise classes implement kar sakti hain. Ye un methods ko specify karta hai jinhe implementing classes provide karti hain.
+		
+		Note : Primitive data types Java mein predefined hote hain, jabki non-primitive data types mein classes, arrays, interfaces aur doosre reference types include hote hain.
