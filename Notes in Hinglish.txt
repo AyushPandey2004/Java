@@ -235,3 +235,124 @@ Note : 1) Methods ke liye camelCase naming convention use karte hain. ex : addTw
 			5. Interface: Ek contract define karne ke liye use hota hai jise classes implement kar sakti hain. Ye un methods ko specify karta hai jinhe implementing classes provide karti hain.
 		
 		Note : Primitive data types Java mein predefined hote hain, jabki non-primitive data types mein classes, arrays, interfaces aur doosre reference types include hote hain.
+
+-> Literals(literals.java) : Literals fixed values hote hain jo directly Java program mein likhe jaate hain aur variables ko assign kiye jaate hain ya expressions mein use hote hain.
+			  1) Types of Literals :
+			  		i) Integer Literal: Whole number values ko represent karne ke liye use hota hai. Example: 10, 100, -50.
+
+					ii) Floating-Point Literal: Decimal values ko represent karne ke liye use hota hai. Example: 10.5, 25.75f.
+
+					iii) Character Literal: Ek single character ko represent karne ke liye use hota hai, jo single quotes ke andar likha jaata hai. Example: 'A', 'B'.
+
+					iv) String Literal: Characters ke sequence ko represent karne ke liye use hota hai, jo double quotes ke andar likha jaata hai. Example: "Hello", "Java".
+
+					v) Boolean Literal: Sirf do values ko represent karne ke liye use hota hai: true ya false.
+
+					vi) Null Literal: Reference value ki absence ko represent karta hai. Example: null.
+
+-> Keywords : Keywords Java ke reserved words hote hain jinka language mein pehle se defined meaning aur specific purpose hota hai. Inhe identifiers ke roop mein use nahi kar sakte, jaise variable names, method names ya class names.
+			1) Some Important Keywords :
+				i) class: Java mein class declare karne ke liye use hota hai.
+
+				ii) public: Ek access modifier hai jo Java ke access rules ke according class ya member ko accessible banata hai.
+				
+				iii)static: Kisi member ko declare karne ke liye use hota hai jo individual objects ke bajaye class se belong karta hai.
+
+				iv) void: Indicate karta hai ki method koi value return nahi karta.
+
+				v) int: Integer variable declare karne ke liye use hota hai.
+
+				vi) if: Jab specified condition true hoti hai, tab code ke block ko execute karne ke liye use hota hai.
+
+				vii) else: Jab if condition false hoti hai, tab code ke block ko execute karne ke liye use hota hai.
+
+				viii) for: Code ke block ko repeatedly execute karne ke liye use hota hai.
+
+				ix) while: Jab tak condition true hoti hai, tab tak code ke block ko repeatedly execute karne ke liye use hota hai.
+
+				x) return: Method se bahar nikalne aur optionally koi value return karne ke liye use hota hai.
+
+				xi) new: Objects aur arrays create karne ke liye use hota hai.
+
+				xii) this: Current object ko refer karne ke liye use hota hai.
+			
+			-> Note :
+				1) Java keywords ko variable, method ya class names ke roop mein use nahi kar sakte.
+
+				2) Java case-sensitive hai. Example ke liye, class ek keyword hai, lekin Class nahi hai.
+
+				3) true, false aur null reserved literals hain, keywords nahi hain.
+
+				4) Java mein 51 reserved keywords hain. Java 8 mein 50 reserved keywords the; _ ko Java 9 mein reserved keyword ke roop mein add kiya gaya tha.
+
+
+-> User Input and Output(input.java) : User input us data ya information ko refer karta hai jo user program ke execution ke dauran program ko provide karta hai. Java user se input lene ke liye Scanner class provide karta hai.
+				1) Import Scanner Package :
+					
+					i) import java.util.*;
+
+					ii) Iska use java.util package se classes aur interfaces import karne ke liye hota hai. * humein us package ki accessible classes aur interfaces use karne ki permission deta hai.
+
+				2) Create Scanner Object :
+
+					i) Scanner sc = new Scanner(System.in);
+
+				-> Here :
+
+					i) Scanner : Java ki ek predefined class hai jiska use user se input lene ke liye hota hai.
+
+					ii) sc : Scanner object ka naam hai.
+
+					iii) new : Ek keyword hai jiska use naya object create karne ke liye hota hai.
+
+					iv) System.in : Standard input stream hai jiska use keyboard se input receive karne ke liye hota hai.
+				
+				3) Scanner Methods :
+
+					i) nextInt() : Integer input lene ke liye use hota hai.
+
+					ii) nextFloat() : Float input lene ke liye use hota hai.
+
+					iii) nextDouble() : Double input lene ke liye use hota hai.
+
+					iv) nextLong() : Long input lene ke liye use hota hai.
+
+					v) nextShort() : Short input lene ke liye use hota hai.
+
+					vi) nextByte() : Byte input lene ke liye use hota hai.
+
+					vii) nextBoolean() : Boolean input lene ke liye use hota hai.
+
+					viii) next() : Ek single word input lene ke liye use hota hai.
+
+					ix) nextLine() : Ek complete line input lene ke liye use hota hai.
+
+					x) next().charAt(0) : Ek single character input lene ke liye use hota hai.
+				
+				-> Note :
+
+					i) Hum ScannerObject.hasScannermethod(); ka use karke check kar sakte hain ki user ne valid input enter kiya hai ya nahi.
+
+					ii) sc.close() Scanner object ko close karta hai. Agar Scanner System.in se connected hai, toh ise close karne par standard input stream bhi close ho jaati hai.
+
+					iii) Output ke liye hum System.out.print() ya println() use karte hain. print same line mein output deta hai aur println next line mein output deta hai.
+
+-> Comments(comment.java) : Comments Java mein non-executable statements hote hain jinka use code ko explain karne aur use zyada readable aur understandable banane ke liye hota hai. Program execution ke dauran compiler inhe ignore karta hai.
+
+			1) Types of Comments : 
+				
+				i) Single-Line Comment : Ek single line mein comments likhne ke liye use hota hai. Yeh // se start hota hai.
+
+				ii) Multi-Line Comment : Multiple lines mein comments likhne ke liye use hota hai. Yeh /* se start hota hai aur */ par end hota hai.
+
+				iii) Doccumentation Comment ; Java classes, methods aur fields ke liye documentation generate karne ke liye use hota hai. Yeh /** se start hota hai aur */ par end hota hai. Ise commonly Javadoc tool ke saath use kiya jaata hai.
+
+			-> Note :
+
+				i)  Java compiler program execution ke dauran comments ko ignore karta hai.
+
+				ii) Comments developers ko code samajhne mein help karte hain.
+
+				iii) Comments program ke execution ko affect nahi karte hain.
+
+				iv) Javadoc tool ka use karke documentation comments se HTML documentation generate ki ja sakti hai.

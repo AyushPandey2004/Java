@@ -179,3 +179,124 @@ Note : 1) For the funtion we use pascal naming convention. ex : AddTwoNumber
 			5. Interface: Used to define a contract that classes can implement. It specifies methods that implementing classes are expected to provide.
 		
 		Note : Primitive data types are predefined by Java, whereas non-primitive data types include classes, arrays, interfaces, and other reference types.
+
+-> Literals(literals.java) : Literals are the fixed values that are directly written in a Java program and assigned to variables or used in expressions.
+			  1) Types of Literals :
+			  		i) Integer Literal: Used to represent whole number values. Example: 10, 100, -50.
+
+					ii) Floating-Point Literal: Used to represent decimal values. Example: 10.5, 25.75f.
+
+					iii) Character Literal: Used to represent a single character enclosed in single quotes. Example: 'A', 'B'.
+
+					iv) String Literal: Used to represent a sequence of characters enclosed in double quotes. Example: "Hello", "Java".
+
+					v) Boolean Literal: Used to represent only two values: true or false.
+
+					vi) Null Literal: Represents the absence of a reference value. Example: null.
+
+-> Keywords : Keywords are reserved words in Java that have predefined meanings and specific purposes in the language. They cannot be used as identifiers, such as variable names, method names, or class names.
+			1) Some Important Keywords :
+				i) class: Used to declare a class in Java.
+
+				ii) public: An access modifier that makes a class or member accessible according to Java's access rules.
+				
+				iii)static: Used to declare a member that belongs to the class rather than individual objects.
+
+				iv) void: Indicates that a method does not return any value.
+
+				v) int: Used to declare an integer variable.
+
+				vi) if: Used to execute a block of code when a specified condition is true.
+
+				vii) else: Used to execute a block of code when the if condition is false.
+
+				viii) for: Used to execute a block of code repeatedly.
+
+				ix) while: Used to execute a block of code repeatedly as long as a condition is true.
+
+				x) return: Used to exit a method and optionally return a value.
+
+				xi) new: Used to create objects and arrays.
+
+				xii) this: Used to refer to the current object.
+			
+			-> Note :
+				1) Java keywords cannot be used as variable, method, or class names.
+
+				2) Java is case-sensitive. For example, class is a keyword, but Class is not.
+
+				3) true, false, and null are reserved literals, not keywords.
+
+				4) Java has 51 reserved keywords. Java 8 had 50 reserved keywords; _ was added as a reserved keyword in Java 9.
+
+
+-> User Input and Output(input.java) : User input refers to the data or information provided by a user to a program during its execution. Java provides the Scanner class to take input from the user.
+				1) Import Scanner Package :
+					
+					i) import java.util.*;
+
+					ii) It is used to import classes and interfaces from the java.util package. The * allows us to use the accessible classes and interfaces of that package.
+
+				2) Create Scanner Object :
+
+					i) Scanner sc = new Scanner(System.in);
+
+				-> Here :
+
+					i) Scanner : A predefined class in Java used to take input from the user.
+
+					ii) sc : The name of the Scanner object.
+
+					iii) new : A keyword used to create a new object.
+
+					iv) System.in : The standard input stream used to receive input from the keyboard.
+				
+				3) Scanner Methods :
+
+					i) nextInt() : Used to take integer input.
+
+					ii) nextFloat() : Used to take float input.
+
+					iii) nextDouble() : Used to take double input.
+
+					iv) nextLong() : Used to take long input.
+
+					v) nextShort() : Used to take short input.
+
+					vi) nextByte() : Used to take byte input.
+
+					vii) nextBoolean() : Used to take boolean input.
+
+					viii) next() : Used to take a single word as input.
+
+					ix) nextLine() : Used to take a complete line as input.
+
+					x) next().charAt(0) : Used to take a single character as input.
+				
+				-> Note :
+
+					i) we can use ScannerObject.hasScannermethod(); to check user enter valid input or not.
+
+					ii) sc.close() closes the Scanner object. If the Scanner is connected to System.in, closing it also closes the standard input stream.
+
+					iii) For output we're using System.out.print() or println(). print is use for same line and println use for nextline.
+
+-> Comments(comment.java) : Comments are non-executable statements in Java that are used to explain code and make it more readable and understandable. They are ignored by the compiler during program execution.
+
+			1) Types of Comments : 
+				
+				i) Single-Line Comment : Used to write comments in a single line. It starts with //.
+
+				ii) Multi-Line Comment : Used to write comments across multiple lines. It starts with /* and ends with */.
+
+				iii) Doccumentation Comment ; Used to generate documentation for Java classes, methods, and fields. It starts with /** and ends with */. It is commonly used with the Javadoc tool.
+
+			-> Note :
+
+				i)  Comments are ignored by the Java compiler during program execution.
+
+				ii) Comments help developers understand the code.
+
+				iii) Comments do not affect the execution of a program.
+
+				iv) Documentation comments can be used to generate HTML documentation using the Javadoc tool.
