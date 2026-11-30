@@ -11,7 +11,6 @@ public class comment{
         * This method adds two numbers.
         * @param a First number
         * @param b Second number
-        * @return Sum of two numbers
          */
 
         int age = 20;

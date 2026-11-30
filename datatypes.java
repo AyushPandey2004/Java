@@ -2,7 +2,7 @@ public class datatypes {
 
     public static void main(String[] args) {
 
-        // 1. Primitive Data Types
+        // 1. Primitive DataTypes
 
         byte a = 100;                 // Stores small integer values
         short b = 1000;               // Stores integer values
@@ -15,7 +15,7 @@ public class datatypes {
         char grade = 'A';             // Stores a single character
         boolean isPassed = true;      // Stores true or false
 
-        // 2. Non-Primitive Data Types
+        // 2. Non-Primitive DataTypes
 
         String name = "Ayush";        // Stores text
 
@@ -24,7 +24,7 @@ public class datatypes {
         // Creating an object of Student class
         Student student = new Student();
 
-        // Printing Primitive Data Types
+        // Printing Primitive DataTypes
 
         System.out.println("Byte: " + a);
         System.out.println("Short: " + b);
@@ -35,7 +35,7 @@ public class datatypes {
         System.out.println("Grade: " + grade);
         System.out.println("Passed: " + isPassed);
 
-        // Printing Non-Primitive Data Types
+        // Printing Non-Primitive DataTypes
 
         System.out.println("Name: " + name);
         System.out.println("First Mark: " + marks[0]);

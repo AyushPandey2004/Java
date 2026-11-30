@@ -4,7 +4,7 @@ public class input {
 
     public static void main(String[] args) {
 
-        // Scanner object create kar rahe hain
+        // Scanner object create kar rahe hai
         Scanner sc = new Scanner(System.in);
 
         // User se name input le rahe hain

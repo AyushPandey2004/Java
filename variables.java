@@ -11,7 +11,7 @@ public class variables {
         // Local Variables
         int marks = 85;
 
-        // Valid Variable Naming Examples
+        // Valid Variable Naming
         int age = 20;
         int age2 = 21;
         int _number = 10;

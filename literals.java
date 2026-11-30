@@ -5,6 +5,9 @@ public class literals{
         char grade = 'A';          // Character literal
         String name = "Ayush";     // String literal
         boolean isPassed = true;   // Boolean literal
+
+        // Printing Values 
+        
         System.out.println("Age : "+age);
         System.out.println("Salary : "+salary);
         System.out.println("grade : "+grade);
