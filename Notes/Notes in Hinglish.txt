@@ -356,3 +356,84 @@ Note : 1) Methods ke liye camelCase naming convention use karte hain. ex : addTw
 				iii) Comments program ke execution ko affect nahi karte hain.
 
 				iv) Javadoc tool ka use karke documentation comments se HTML documentation generate ki ja sakti hai.
+
+-> Operators(operator.java) : Java mein operators special symbols hote hain jinka use variables aur values par operations perform karne ke liye hota hai.
+
+	-> Types of Operators :
+		i) Arithmetic Operators: Mathematical operations perform karne ke liye use hote hain.
+
+		ii) Unary Operators: Ek single operand par operations perform karne ke liye use hote hain.
+
+		iii) Assignment Operators: Variables ko values assign karne ke liye use hote hain.
+
+		iv) Relational Operators: Do values ko compare karne ke liye use hote hain. Ye boolean value (true ya false) return karte hain.
+
+		v) Logical Operators: Boolean conditions ko combine ya reverse karne ke liye use hote hain.
+
+		vi) Bitwise Operators: Integer values ke individual bits par operations perform karne ke liye use hote hain.
+
+		vii) Shift Operators: Kisi number ke bits ko left ya right shift karne ke liye use hote hain.
+
+		viii) Ternary Operator: if-else statement ke shortcut ke roop mein use hota hai. Yeh three operands leta hai.
+
+		ix) instanceof Operator: Check karne ke liye use hota hai ki koi object kisi particular class se belong karta hai ya kisi particular interface ko implement karta hai. Yeh boolean value return karta hai.
+	
+	-> Note :
+		
+		i) Operators operands par operations perform karte hain. Example ke liye, a + b mein a aur b operands hain, aur + operator hai.
+		
+		ii) = ek assignment operator hai, jabki == ek relational operator hai jiska use comparison ke liye hota hai.
+		
+		iii) ++ aur -- ko prefix aur postfix dono forms mein use kar sakte hain:
+   			- Prefix: ++a, --a
+   			- Postfix: a++, a--
+
+		iv) && aur || short-circuit logical operators hain. Jab result pehle se determine ho jaata hai, toh ye second condition ko evaluate karna skip kar sakte hain.
+
+		v) Java operators ek specific precedence aur associativity order follow karte hain, jo decide karta hai ki expressions kis order mein evaluate honge.
+
+-> Operator Precedence : Operator precedence decide karta hai ki kisi expression mein kaunsa operator pehle perform hoga.
+
+-> Operator Associativity : Jab operators ki precedence same hoti hai, toh associativity evaluation ki direction decide karti hai.
+
+-> Yahan higher precedence se lower precedence aur associativity ki list di gayi hai :
+	
+	| (), [], . | Left to Right |
+	
+	| ++, --, +, -, !, ~ | Right to Left |
+	
+	| *, /, % | Left to Right |
+	
+	| +, - | Left to Right |
+	
+	| <<, >>, >>> | Left to Right |
+	
+	| <, >, <=, >=, instanceof | Left to Right |
+	
+	| ==, != | Left to Right |
+	
+	| & | Left to Right |
+	
+	| ^ | Left to Right |
+	
+	| | | Left to Right |
+	
+	| && | Left to Right |
+	
+	| || | Left to Right |
+	
+	| ?: | Right to Left |
+
+	| =, +=, -=, *=, /=, %= | Right to Left |
+
+	-> Note :
+
+		i) Higher precedence wale operators, lower precedence wale operators se pehle perform hote hain.
+
+		ii) Agar operators ki precedence same hoti hai, toh associativity grouping ki direction decide karti hai.
+
+		iii) Evaluation ka order change karne ke liye parentheses () ka use kar sakte hain.
+	
+		vi) Precedence = Kis operator ki priority higher hai?
+		
+		v) Associativity = Operators kis direction mein group hote hain?

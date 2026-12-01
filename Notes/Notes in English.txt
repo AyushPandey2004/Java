@@ -300,3 +300,85 @@ Note : 1) For the funtion we use pascal naming convention. ex : AddTwoNumber
 				iii) Comments do not affect the execution of a program.
 
 				iv) Documentation comments can be used to generate HTML documentation using the Javadoc tool.
+
+-> Operators(operator.java) : Operators in Java are special symbols used to perform operations on variables and values.
+
+	-> Types of Operators :
+		i) Arithmetic Operators: Used to perform mathematical operations.
+
+		ii) Unary Operators: Used to perform operations on a single operand.
+
+		iii) Assignment Operators: Used to assign values to variables.
+
+		iv) Relational Operators: Used to compare two values. They return a boolean value (true or false).
+
+		v) Logical Operators: Used to combine or reverse boolean conditions.
+
+		vi) Bitwise Operators: Used to perform operations on individual bits of integer values.
+
+		vii) Shift Operators: Used to shift the bits of a number left or right.
+
+		viii) Ternary Operator: Used as a shortcut for the if-else statement. It takes three operands
+
+		ix) instanceof Operator: Used to check whether an object belongs to a particular class or implements a particular interface. It returns a boolean value.
+	
+	-> Note :
+		
+		i) Operators perform operations on operands. For example, in a + b, a and b are operands, and + is the operator.
+		
+		ii) = is an assignment operator, whereas == is a relational operator used for comparison.
+		
+		iii) ++ and -- can be used in both prefix and postfix forms:
+   			- Prefix: ++a, --a
+   			- Postfix: a++, a--
+
+		iv) && and || are short-circuit logical operators. They may skip evaluating the second condition when the result is already determined.
+
+		v) Java operators follow a specific precedence and associativity order, which determines the order in which expressions are evaluated.
+
+-> Operator Precedence : Operator precedence decides which operator will be performed first in an expression.
+
+-> Operator Associativity : Associativity decides the direction of evaluation when operators have the same precedence.
+
+-> Here the list of higher precedence to lower precedence and associativity :
+	
+	| (), [], . | Left to Right |
+	
+	| ++, --, +, -, !, ~ | Right to Left |
+	
+	| *, /, % | Left to Right |
+	
+	| +, - | Left to Right |
+	
+	| <<, >>, >>> | Left to Right |
+	
+	| <, >, <=, >=, instanceof | Left to Right |
+	
+	| ==, != | Left to Right |
+	
+	| & | Left to Right |
+	
+	| ^ | Left to Right |
+	
+	| | | Left to Right |
+	
+	| && | Left to Right |
+	
+	| || | Left to Right |
+	
+	| ?: | Right to Left |
+
+	| =, +=, -=, *=, /=, %= | Right to Left |
+
+	-> Note :
+
+		i) Higher precedence operators are performed before lower precedence operators.
+
+		ii) If operators have the same precedence, associativity decides the direction of grouping.
+
+		iii) Parentheses () can be used to change the order of evaluation.
+	
+		vi) Precedence = Which operator has higher priority?
+		
+		v) Associativity = Which direction are operators grouped?
+
